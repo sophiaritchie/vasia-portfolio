@@ -145,7 +145,13 @@
 
   /* ============ REELS ============ */
   .reels-row{ display:flex; gap:1rem; flex-wrap:wrap; align-items:flex-start; }
-  .reel{ flex:1 1 300px; max-width:400px; display:flex; flex-direction:column; }
+  .reel{ flex:1 1 220px; max-width:400px; display:flex; flex-direction:column; }
+  .short-frame{ position:relative; aspect-ratio:9/16; background:#000; overflow:hidden; border:1px solid var(--line); }
+  .short-frame iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .series-tag{ font-family:var(--utility); font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--mono); margin:-.4rem 0 1rem; }
+  #reels .reels-row{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
+  #reels .reel{ max-width:none; }
+  #other-work .reels-row{ max-width:400px; }
   /* Instagram's embed.js swaps the blockquote for an iframe; these keep it on-style and sized to the column */
   .reel .instagram-media{
     background:var(--paper-2) !important;
@@ -218,6 +224,7 @@
     .project-grid{ grid-template-columns:1fr; }
     .media-row{ grid-template-columns:1fr; }
     .reel{ max-width:none; }
+    #reels .reels-row{ grid-template-columns:1fr; max-width:400px; }
   }
 
   /* ============ ABOUT ============ */
@@ -277,21 +284,28 @@
     <div class="project-grid">
       <div class="project-index">
         <span class="num">01</span>
-        <h3>Reels</h3>
-        <p>Short-form video for social.</p>
+        <h3>Promotional Reels for Good Numbers</h3>
+        <p class="series-tag">New Zealand FinTech Startup</p>
+        <p>A series of short-form promotional reels for social.</p>
       </div>
       <div class="reels-row">
-        <div class="reel">
-          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DdyjgY6RzFi/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
-            <a href="https://www.instagram.com/reel/DdyjgY6RzFi/" target="_blank" rel="noopener">View reel on Instagram ↗</a>
-          </blockquote>
-          <div class="video-cap">Reel</div>
-        </div>
         <div class="reel">
           <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dfx5q_YhHRR/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
             <a href="https://www.instagram.com/reel/Dfx5q_YhHRR/" target="_blank" rel="noopener">View reel on Instagram ↗</a>
           </blockquote>
-          <div class="video-cap">Reel</div>
+          <div class="video-cap">Good Numbers — Reel 1</div>
+        </div>
+        <div class="reel">
+          <div class="short-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/uBXtBRtRQRA" title="Good Numbers promotional reel 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <div class="video-cap">Good Numbers — Reel 2</div>
+        </div>
+        <div class="reel">
+          <div class="short-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/bxbQYOJ18As" title="Good Numbers promotional reel 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <div class="video-cap">Good Numbers — Reel 3</div>
         </div>
       </div>
     </div>
@@ -391,6 +405,21 @@
   <p class="about-text reveal">Audiovisual production, live streaming, video, sound and post-production. I work across both technical and creative aspects of production.</p>
   <div class="skills reveal">
     <span>Live streaming</span> · <span>Video</span> · <span>Audio</span> · <span>Recording</span> · <span>Post-production</span>
+  </div>
+</section>
+
+<!-- ============ OTHER WORK ============ -->
+<section id="other-work" class="wrap">
+  <div class="section-head reveal">
+    <h2>Other Work</h2>
+  </div>
+  <div class="reels-row reveal">
+    <div class="reel">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DdyjgY6RzFi/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+        <a href="https://www.instagram.com/reel/DdyjgY6RzFi/" target="_blank" rel="noopener">View reel on Instagram ↗</a>
+      </blockquote>
+      <div class="video-cap">Reel</div>
+    </div>
   </div>
 </section>
 
